@@ -7,7 +7,6 @@ export interface QueryApiSuccess {
 	updatedAt: string;
 	stale?: boolean;
 }
-
 export interface QueryApiError {
 	ok: false;
 	error: string;
